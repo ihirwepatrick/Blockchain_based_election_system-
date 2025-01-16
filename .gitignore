@@ -15,14 +15,11 @@ build/
 *.tsbuildinfo
 
 # dotenv environment variables file
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
 # VS Code settings
-.vscode/
 
 # Mac system files
 .DS_Store
@@ -43,3 +40,4 @@ truffle-config.js
 # Web3 & ethers config or node_modules for Solidity development
 web3.js/
 ethers.js/
+config.bat
